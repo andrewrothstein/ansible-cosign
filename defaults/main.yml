@@ -1,6 +1,6 @@
 ---
 # defaults file for cosign
-cosign_ver: 3.1.6
+cosign_ver: 3.1.7
 cosign_arch_map:
   aarch64: arm64
   arm64: arm64
@@ -915,3 +915,22 @@ cosign_checksums:
     linux-s390x: sha256:0abe5b5410743ecfa84695b8f48c0e6b40717d0b377a993cd6d7a9d729a4b131
     # https://github.com/sigstore/cosign/releases/download/v3.1.6/cosign-windows-amd64.exe
     windows-amd64: sha256:0a5abb35f16b18266d6f3991cb69f8933c4449c1eafb475ae57bde554b273ddf
+  '3.1.7':
+    # https://github.com/sigstore/cosign/releases/download/v3.1.7/cosign-darwin-amd64
+    darwin-amd64: sha256:95e7b4de8ede9874d7e3550e80ba792341490fa6ad33b8dd704dec9fa86943b6
+    # https://github.com/sigstore/cosign/releases/download/v3.1.7/cosign-darwin-arm64
+    darwin-arm64: sha256:b631fe3891235e5359c0564b789b958862b36cb16ef476954caac7e57c150522
+    # https://github.com/sigstore/cosign/releases/download/v3.1.7/cosign-linux-amd64
+    linux-amd64: sha256:51c91de4d1a42872db0067b48518175e8cb08f6c1d53c21bdc8cb1c552f53afe
+    # https://github.com/sigstore/cosign/releases/download/v3.1.7/cosign-linux-arm
+    linux-arm: sha256:7dd158cb3845c25ff11f5c77b5aaaba22aa8cfeba4c891df0b7480127aca96ad
+    # https://github.com/sigstore/cosign/releases/download/v3.1.7/cosign-linux-arm64
+    linux-arm64: sha256:c84ae4e7cf6e53144927a255cc74f160d737d916332d2e78eec681ec33b90977
+    # https://github.com/sigstore/cosign/releases/download/v3.1.7/cosign-linux-ppc64le
+    linux-ppc64le: sha256:a2e73c5ff7fa55cca72d4e6711e7dab18775e76d95bc4ef542115836aa6af3f6
+    # https://github.com/sigstore/cosign/releases/download/v3.1.7/cosign-linux-riscv64
+    linux-riscv64: sha256:34dec4796120cf7518ba0bff7f3abafe9e02867028f81cdfedc62acd3a40d8c4
+    # https://github.com/sigstore/cosign/releases/download/v3.1.7/cosign-linux-s390x
+    linux-s390x: sha256:845f4b39d4ddf1584e4a811ed59ce8cf11005c32dc0ee7f0f130d7e9f3709bb1
+    # https://github.com/sigstore/cosign/releases/download/v3.1.7/cosign-windows-amd64.exe
+    windows-amd64: sha256:be12bfd0f59136ea1c044edbca976a15b448a931239c58e020edc90dd6721695
