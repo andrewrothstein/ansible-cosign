@@ -687,6 +687,25 @@ cosign_checksums:
     linux-s390x: sha256:6448f1e5dff9274aac2125036ee932a03db744cb5a0199f18c8fbd7faa421bdb
     # https://github.com/sigstore/cosign/releases/download/v2.6.5/cosign-windows-amd64.exe
     windows-amd64: sha256:19ec346d0050f59ffad9694da97ef9704be34ec60ddc41c5f1d16d8619385825
+  '2.6.6':
+    # https://github.com/sigstore/cosign/releases/download/v2.6.6/cosign-darwin-amd64
+    darwin-amd64: sha256:0e7ec41153e375c4c3a6f56d79553463ac5ddf4ba62fc43a577875e096686208
+    # https://github.com/sigstore/cosign/releases/download/v2.6.6/cosign-darwin-arm64
+    darwin-arm64: sha256:0f2d189dcedbd5da8025072ab7ba27d76687164bf5f60ea3601050cc173363e4
+    # https://github.com/sigstore/cosign/releases/download/v2.6.6/cosign-linux-amd64
+    linux-amd64: sha256:5fa3aa8eb78b8bdb29f129ee080a7581b411fa2240e270174f8b0ce18ef78905
+    # https://github.com/sigstore/cosign/releases/download/v2.6.6/cosign-linux-arm
+    linux-arm: sha256:90676f488b430282b0665632a7d435165b661c91d643955715ce0df6653f6c1a
+    # https://github.com/sigstore/cosign/releases/download/v2.6.6/cosign-linux-arm64
+    linux-arm64: sha256:542d347f063b024a68bdf6f84927f5093b9684c843021a04b0ecdf2fef9e39d7
+    # https://github.com/sigstore/cosign/releases/download/v2.6.6/cosign-linux-ppc64le
+    linux-ppc64le: sha256:8c41f8c40a077635f5783db08197bb161b678f1dbdb77461edc84a9b553c7693
+    # https://github.com/sigstore/cosign/releases/download/v2.6.6/cosign-linux-riscv64
+    linux-riscv64: sha256:2f11dc952f4d8dc89709c1f8740b2b12979009315397789953de9c291ed6ca22
+    # https://github.com/sigstore/cosign/releases/download/v2.6.6/cosign-linux-s390x
+    linux-s390x: sha256:e5ab033cdc3ae9890699a0f5d04836c6ddfe28c7c47d75674538833a6ac7bb53
+    # https://github.com/sigstore/cosign/releases/download/v2.6.6/cosign-windows-amd64.exe
+    windows-amd64: sha256:6f0a35ed946e51204e695516bf5c5c16523e40cdc82845d30fbeb123dfc616ce
   '3.0.1':
     # https://github.com/sigstore/cosign/releases/download/v3.0.1/cosign-darwin-amd64
     darwin-amd64: sha256:260c174b80d6401a7d2703109eb32f6a0bdbddd2ac91d3268dc96a51238d96ab
